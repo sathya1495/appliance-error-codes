@@ -1,0 +1,254 @@
+[
+  {
+    "code": "3E",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "The Samsung Washing Machine error code 3E indicates a motor/hall sensor error. This error occurs when the washing machine's motor or hall sensor fails to communicate properly, causing the    machine t",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Power Cycle the Washing Machine",
+      "Step 2: Check the Hall Sensor",
+      "Step 3: Inspect the Motor"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-3e/"
+  },
+  {
+    "code": "4E",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "The Samsung Washing Machine error code 4E indicates a water fill timeout, which means the machine is unable to fill with water within the expected time frame. This error can cause the machine    to st",
+    "difficulty": "Easy",
+    "time_estimate": "15-30 minutes",
+    "common_causes": [
+      "Reset the Washing Machine",
+      "Check the Water Level Sensor",
+      "Inspect the Water Supply Lines"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-4e/"
+  },
+  {
+    "code": "5E",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "Error code 5E on your Samsung Washing Machine indicates a not draining issue. This means that water is not being drained from the washer, causing it to overflow and potentially leading to    damage. I",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Washing Machine",
+      "Check the Drain Pump Filter",
+      "Inspect the Drain Hose"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-5e/"
+  },
+  {
+    "code": "8E",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "The Samsung Washing Machine error code 8E indicates a motor overcurrent error, which means the motor is drawing too much power. This can cause the washing machine to overheat, vibrate excessively,    ",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Washing Machine",
+      "Step 2: Check the Motor Windings",
+      "Step 3: Inspect the Motor Control Board"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-8e/"
+  },
+  {
+    "code": "bE",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "The Samsung Washing Machine error code bE indicates a motor short circuit error, which can cause the machine to stop working or produce unusual noises. This error is often accompanied by    symptoms s",
+    "difficulty": "Hard",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset Power Cycle",
+      "Check for Loose Connections",
+      "Inspect the Motor Control Board"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-be/"
+  },
+  {
+    "code": "CE",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "The Samsung Washing Machine error code CE indicates that the washing machine has detected an abnormal water temperature. This can cause the machine to stop mid-cycle or prevent it from starting altoge",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Power Cycle the Washing Machine",
+      "Step 2: Check the Water Temperature Sensor",
+      "Step 3: Inspect the Heating Element"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-ce/"
+  },
+  {
+    "code": "dE",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "Error code dE on your Samsung Washing Machine indicates that the door was detected as open during a cycle. This can cause the machine to stop working and display the error code. If you're    experienc",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Power Cycle the Washing Machine",
+      "Step 2: Check the Door Sensor Switch",
+      "Step 3: Check the Door Alignment"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-de/"
+  },
+  {
+    "code": "HE",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "The Samsung Washing Machine error code HE indicates a water heating error. This means your washing machine's water heater is not functioning properly, and you may notice issues like cold    water duri",
+    "difficulty": "Medium",
+    "time_estimate": "30-45 minutes",
+    "common_causes": [
+      "Step 1: Power Cycle the Washing Machine",
+      "Step 2: Check the Water Heater Thermostat",
+      "Step 3: Inspect the Water Heater Element"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-he/"
+  },
+  {
+    "code": "LE",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "Samsung Washing Machine error code LE indicates a water leak or excessive suds issue. This can be due to a clogged drain pump filter, kinked or blocked drain hose, or faulty sensors. Regularly    chec",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Washing Machine",
+      "Check the Drain Pump Filter",
+      "Inspect the Drain Hose"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-le/"
+  },
+  {
+    "code": "OE",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "The Samsung Washing Machine error code OE indicates that your washing machine has detected too much water, resulting in an overfill. This can cause the machine to stop mid-cycle and display    the err",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset and Power Cycle the Washing Machine",
+      "Step 2: Check the Water Level Sensor",
+      "Step 3: Inspect the Drain Pump and Filter"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-oe/"
+  },
+  {
+    "code": "SYMPTOM\u2011LOUD\u2011NOISE",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "The SYMPTOM\u2011LOUD\u2011NOISE code appears when a Samsung washer produces a banging, grinding, or rattling sound during any cycle. The noise usually comes from the drum, motor, or suspension system and signa",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Quick Power Reset",
+      "Open the Door and Look Inside the Drum",
+      "Inspect Shock Absorbers and Suspension Rods"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-symptom\u2011loud\u2011noise/"
+  },
+  {
+    "code": "SYMPTOM\u2011NOT\u2011DRAINING",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "The SYMPTOM\u2011NOT\u2011DRAINING code appears when the washer detects water left in the tub after a drain cycle. The machine stops, shows the error, and won\u2019t continue the wash or spin.",
+    "difficulty": "Medium",
+    "time_estimate": "30\u201145 minutes",
+    "common_causes": [
+      "Power\u2011cycle the washer (quick reset)",
+      "Inspect the drain hose for kinks or blockage",
+      "Clean the pump filter and check the impeller"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-symptom\u2011not\u2011draining/"
+  },
+  {
+    "code": "SYMPTOM\u2011VIBRATING",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "The SYMPTOM\u2011VIBRATING code appears when the washer\u2019s drum shakes or rattles violently during a cycle. You\u2019ll feel the machine moving side\u2011to\u2011side, hear loud thumping, and the load may not spin properl",
+    "difficulty": "Medium",
+    "time_estimate": "30\u201145 minutes",
+    "common_causes": [
+      "Power\u2011cycle the washer (60\u2011second reset)",
+      "Confirm the unit is level",
+      "Inspect and tighten suspension springs"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-symptom\u2011vibrating/"
+  },
+  {
+    "code": "SYMPTOM\u2011WONT\u2011FILL",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "The SYMPTOM\u2011WONT\u2011FILL code appears when the washer detects that the tub is not receiving the expected amount of water during a fill cycle. The machine pauses, displays the error, and refuses to start,",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Power reset \u2013 the 60\u2011second check",
+      "Verify water supply and hose condition",
+      "Test the water inlet valve electrically"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-symptom\u2011wont\u2011fill/"
+  },
+  {
+    "code": "SYMPTOM\u2011WANT\u2011SPIN",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "The SYMPTOM\u2011WANT\u2011SPIN code appears when the washer detects that the drum is not rotating during the spin cycle. The machine may pause, flash a spin icon, or stop after the wash phase, leaving water in",
+    "difficulty": "Medium",
+    "time_estimate": "30\u201160 minutes",
+    "common_causes": [
+      "Power\u2011Cycle Reset (60\u2011Second Check)",
+      "Verify Door Is Fully Closed and Latch Engaged",
+      "Inspect the Drive Belt"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-symptom\u2011want\u2011spin/"
+  },
+  {
+    "code": "tE-parts",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "Guide to the best replacement thermistors and repair parts for fixing Samsung Washing Machine error code tE. Includes part numbers, compatibility info, and where to buy.",
+    "difficulty": "Easy",
+    "time_estimate": "15-30 minutes",
+    "common_causes": [
+      "Step 1: Identify Your Samsung Model Number",
+      "Step 2: Choose the Right Replacement Part",
+      "Step 3: Install the New Thermistor"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-te-parts/"
+  },
+  {
+    "code": "tE",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "The Samsung Washing Machine error code tE indicates a thermistor error, which means the temperature sensor is not functioning correctly. This can cause the washing machine to malfunction,    display a",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Washing Machine",
+      "Step 2: Check the Thermistor Connections",
+      "Step 3: Replace the Thermistor"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-te/"
+  },
+  {
+    "code": "UE",
+    "brand": "Samsung",
+    "appliance": "Washing Machine",
+    "meaning": "Error code UE on your Samsung Washing Machine indicates an unbalanced load, which can prevent the washing machine from spinning properly. This error is often accompanied by vibrations, loud    noises,",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset and Power Cycle",
+      "Step 2: Check the hall sensor",
+      "Step 3: Check the hall sensor"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/washing-machine/error-ue/"
+  }
+]

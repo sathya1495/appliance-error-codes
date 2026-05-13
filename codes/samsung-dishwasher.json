@@ -1,0 +1,198 @@
+[
+  {
+    "code": "HE",
+    "brand": "Samsung",
+    "appliance": "Dishwasher",
+    "meaning": "The water heater is not heating properly. Your dishwasher's thermistor or heating element has detected that the water isn't reaching the required temperature for the wash cycle. Dishes may come out di",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Dishwasher",
+      "Check the Water Supply Temperature",
+      "Inspect the Heating Element"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dishwasher/error-he/"
+  },
+  {
+    "code": "1E",
+    "brand": "Samsung",
+    "appliance": "Dishwasher",
+    "meaning": "The Samsung Dishwasher error code 1E indicates a water level sensor malfunction. This can cause the dishwasher to not fill with water, not drain properly, or not complete a cycle. It's essential    to",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Dishwasher",
+      "Check the Water Level Sensor",
+      "Inspect the Sensor Wiring"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dishwasher/error-1e/"
+  },
+  {
+    "code": "4E",
+    "brand": "Samsung",
+    "appliance": "Dishwasher",
+    "meaning": "The Samsung Dishwasher error code 4E indicates a water supply error, meaning the dishwasher is not filling with water as expected. This can be caused by issues with the water supply lines,    valves, ",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Dishwasher",
+      "Check the Water Supply Lines",
+      "Inspect the Water Inlet Valve"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dishwasher/error-4e/"
+  },
+  {
+    "code": "5E",
+    "brand": "Samsung",
+    "appliance": "Dishwasher",
+    "meaning": "The Samsung Dishwasher error code 5E indicates a drain error, meaning your dishwasher is not draining properly. This can cause water to accumulate in the dishwasher, leading to poor washing    perform",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Dishwasher",
+      "Check the Drain Hose",
+      "Inspect the Drain Pump Filter"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dishwasher/error-5e/"
+  },
+  {
+    "code": "bE",
+    "brand": "Samsung",
+    "appliance": "Dishwasher",
+    "meaning": "The Samsung Dishwasher error code bE indicates a button or switch error on the control panel. This can cause issues with selecting cycles, starting the dishwasher, or accessing certain features.    As",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Dishwasher",
+      "Inspect the Control Panel",
+      "Check Button Resistance"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dishwasher/error-be/"
+  },
+  {
+    "code": "LC",
+    "brand": "Samsung",
+    "appliance": "Dishwasher",
+    "meaning": "The Samsung Dishwasher error code LC indicates a leak sensor has detected water in the base. This can be caused by a leak in the tub, a faulty drain pump, or a clogged drain hose. Addressing    this i",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Dishwasher",
+      "Inspect the Drain Hose",
+      "Check the Drain Pump Filter"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dishwasher/error-lc/"
+  },
+  {
+    "code": "LE",
+    "brand": "Samsung",
+    "appliance": "Dishwasher",
+    "meaning": "The Samsung Dishwasher error code LE indicates a leak error, meaning water has been detected in the base of the dishwasher. This can cause the dishwasher to malfunction, leading to poor cleaning    pe",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Dishwasher",
+      "Inspect the Base and Drain",
+      "Check the Water Supply Lines"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dishwasher/error-le/"
+  },
+  {
+    "code": "OC",
+    "brand": "Samsung",
+    "appliance": "Dishwasher",
+    "meaning": "The Samsung Dishwasher error code OC indicates an over-level water error, which means the dishwasher has detected too much water in the tub. This can cause the dishwasher to overflow, leading    to wa",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Dishwasher",
+      "Check the Water Level Sensor",
+      "Inspect the Drain Hose"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dishwasher/error-oc/"
+  },
+  {
+    "code": "PE",
+    "brand": "Samsung",
+    "appliance": "Dishwasher",
+    "meaning": "The Samsung Dishwasher error code PE indicates a half-load function error, which means the dishwasher is not able to detect the correct water level or is having issues with the water level    sensor. ",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Dishwasher",
+      "Check the water level sensor",
+      "Measure the water level sensor Resistance"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dishwasher/error-pe/"
+  },
+  {
+    "code": "SYMPTOM-LEAKING",
+    "brand": "Samsung",
+    "appliance": "Dishwasher",
+    "meaning": "The SYMPTOM-LEAKING code tells you that your Samsung dishwasher is letting water escape somewhere during a cycle. You\u2019ll usually see water pooling on the floor, on the countertop, or dripping from the",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Quick Power Reset",
+      "Inspect the Door Gasket",
+      "Check the Bottom Spray Arm"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dishwasher/error-symptom-leaking/"
+  },
+  {
+    "code": "SYMPTOM-NOT-CLEANING",
+    "brand": "Samsung",
+    "appliance": "Dishwasher",
+    "meaning": "The SYMPTOM\u2011NOT\u2011CLEANING code appears when the dishwasher finishes a cycle but dishes remain dirty, greasy, or have food residue. Samsung\u2019s control board interprets low spray pressure, insufficient wa",
+    "difficulty": "Medium",
+    "time_estimate": "30-45 minutes",
+    "common_causes": [
+      "Power Reset \u2013 the 60\u2011second reset",
+      "Inspect and clean the filter assembly",
+      "Examine the spray arms for blockage"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dishwasher/error-symptom-not-cleaning/"
+  },
+  {
+    "code": "SYMPTOM-NOT-DRAINING",
+    "brand": "Samsung",
+    "appliance": "Dishwasher",
+    "meaning": "The SYMPTOM\u2011NOT\u2011DRAINING code appears when the dishwasher\u2019s control board detects that water remains in the tub after a drain cycle. It usually means the drain pump, hose, or related sensor isn\u2019t movi",
+    "difficulty": "Medium",
+    "time_estimate": "30-45 minutes",
+    "common_causes": [
+      "Power reset \u2013 the 60\u2011second check",
+      "Inspect the drain hose for kinks or clogs",
+      "Check the drain pump for obstruction"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dishwasher/error-symptom-not-draining/"
+  },
+  {
+    "code": "SYMPTOM\u2011WONT\u2011START",
+    "brand": "Samsung",
+    "appliance": "Dishwasher",
+    "meaning": "The SYMPTOM\u2011WONT\u2011START code appears when the dishwasher does not begin a wash cycle after you press Start. The display stays dark, no water fills, and the machine makes no noise. The problem usually i",
+    "difficulty": "Medium",
+    "time_estimate": "15-30 minutes",
+    "common_causes": [
+      "Power\u2011cycle the appliance",
+      "Confirm the door is fully closed and the latch engages",
+      "Test the door latch switch for continuity"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dishwasher/error-symptom\u2011wont\u2011start/"
+  },
+  {
+    "code": "tE",
+    "brand": "Samsung",
+    "appliance": "Dishwasher",
+    "meaning": "The Samsung Dishwasher error code tE indicates a thermistor or temperature sensor error. This means the dishwasher is having trouble measuring the water temperature, leading to poorly washed    dishes",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Dishwasher",
+      "Check the Thermistor Connection",
+      "Inspect the Thermistor for Damage"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dishwasher/error-te/"
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "code": "CE",
+    "brand": "LG",
+    "appliance": "Washing Machine",
+    "meaning": "LG Washing Machine error code CE indicates a current/overcurrent error, which means the motor is overloaded. This can be caused by a variety of factors, including a clogged drain pump filter,    worn-",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset Power Cycle",
+      "Check the Drain Pump Filter",
+      "Inspect the Motor and Bearings"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/washing-machine/error-ce/"
+  },
+  {
+    "code": "CL",
+    "brand": "LG",
+    "appliance": "Washing Machine",
+    "meaning": "The LG Washing Machine error code CL indicates that the child lock is activated. This means that the child lock feature, designed to prevent accidental or unauthorized use of the washing    machine, i",
+    "difficulty": "Easy",
+    "time_estimate": "5-10 minutes",
+    "common_causes": [
+      "Step 1: Check the Child Lock Feature",
+      "Step 2: Check for Any Stuck or Faulty Buttons",
+      "Step 3: Check for Any Loose Connections"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/washing-machine/error-cl/"
+  },
+  {
+    "code": "DE",
+    "brand": "LG",
+    "appliance": "Washing Machine",
+    "meaning": "The LG Washing Machine error code DE indicates a door error, where the lid or door is not closing properly. This error is often accompanied by a loud clicking or buzzing sound when you try    to close",
+    "difficulty": "Medium",
+    "time_estimate": "30-45 minutes",
+    "common_causes": [
+      "Step 1: Reset the Washing Machine",
+      "Step 2: Check the Door Strike Assembly",
+      "Step 3: Inspect the Door Latch and Switch"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/washing-machine/error-de/"
+  },
+  {
+    "code": "FE",
+    "brand": "LG",
+    "appliance": "Washing Machine",
+    "meaning": "The LG Washing Machine error code FE indicates a fill error, which means the washing machine is unable to fill with water. This can cause the machine to stop mid-cycle or not start at all.    It's ess",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Washing Machine",
+      "Step 2: Check the Water Level Sensor",
+      "Step 3: Check the Water Inlet Valve"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/washing-machine/error-fe/"
+  },
+  {
+    "code": "IE",
+    "brand": "LG",
+    "appliance": "Washing Machine",
+    "meaning": "LG Washing Machine error code IE indicates a water inlet error. The machine will not fill with water due to a faulty water inlet valve or a clogged water supply line. This error can be frustrating,   ",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Washing Machine",
+      "Step 2: Check the Water Supply Lines",
+      "Step 3: Inspect the Water Inlet Valve"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/washing-machine/error-ie/"
+  },
+  {
+    "code": "LE",
+    "brand": "LG",
+    "appliance": "Washing Machine",
+    "meaning": "The LG Washing Machine error code LE indicates a locked motor error or rotor sensor issue. This error typically occurs when the motor is unable to rotate due to a faulty rotor sensor or a    mechanica",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the washing machine",
+      "Step 2: Check the rotor sensor",
+      "Step 3: Inspect the motor shaft"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/washing-machine/error-le/"
+  },
+  {
+    "code": "PE",
+    "brand": "LG",
+    "appliance": "Washing Machine",
+    "meaning": "LG Washing Machine error code PE indicates a water level sensor (pressure switch) error. This error occurs when the pressure switch fails to detect the correct water level, causing the washing    mach",
+    "difficulty": "Medium",
+    "time_estimate": "30-45 minutes",
+    "common_causes": [
+      "Reset the Washing Machine",
+      "Check the Water Level Sensor",
+      "Inspect the Sensor's Wiring"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/washing-machine/error-pe/"
+  },
+  {
+    "code": "SE",
+    "brand": "LG",
+    "appliance": "Washing Machine",
+    "meaning": "LG Washing Machine error code SE indicates a motor hall sensor error. This occurs when the washing machine's motor control system fails to detect the motor's rotation, causing the machine    to malfun",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Power Cycle the Washing Machine",
+      "Step 2: Check the Motor Hall Sensor Connection",
+      "Step 3: Measure the Motor Hall Sensor Resistance"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/washing-machine/error-se/"
+  },
+  {
+    "code": "SYMPTOM\u2011WONT\u2011SPIN",
+    "brand": "LG",
+    "appliance": "Washing Machine",
+    "meaning": "The SYMPTOM\u2011WONT\u2011SPIN code appears when the washer stops before the spin cycle or never enters spin at all. The machine may fill, agitate, and then pause, leaving clothes soggy. It signals that the sp",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Power\u2011Cycle the Washer (Quick Reset)",
+      "Verify the Door/Lid Lock Is Engaged",
+      "Inspect the Drive Belt and Motor Coupler"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/washing-machine/error-symptom\u2011wont\u2011spin/"
+  },
+  {
+    "code": "tE",
+    "brand": "LG",
+    "appliance": "Washing Machine",
+    "meaning": "The LG Washing Machine error code tE indicates a thermistor or water heating sensor error. This error occurs when the washing machine's thermistor or water heating sensor detects an issue    with the ",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Washing Machine",
+      "Check the Thermistor or Water Heating Sensor",
+      "Inspect the Water Inlet and Heating Element"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/washing-machine/error-te/"
+  },
+  {
+    "code": "UE",
+    "brand": "LG",
+    "appliance": "Washing Machine",
+    "meaning": "The LG Washing Machine error code UE indicates an unbalanced load. This means that the washing machine's sensors have detected an uneven distribution of weight or bulk in the drum. As a result,    the",
+    "difficulty": "Easy",
+    "time_estimate": "15-30 minutes",
+    "common_causes": [
+      "Step 1: Check the Load Balance",
+      "Step 2: Check the Leveling Feet",
+      "Step 3: Check the Drum hall sensor"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/washing-machine/error-ue/"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "code": "d80",
+    "brand": "LG",
+    "appliance": "Dryer",
+    "meaning": "The d80 code tells you that the dryer\u2019s exhaust vent is about 80\u202f% blocked. Air can\u2019t escape fast enough, so the drum stays too hot, the sensor thinks the dryer is still drying, and the cycle runs lon",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Power\u2011Cycle the Dryer (Quick Reset)",
+      "Inspect and Clean the Lint Filter",
+      "Examine the Exterior Exhaust Vent"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/dryer/error-d80/"
+  },
+  {
+    "code": "d95",
+    "brand": "LG",
+    "appliance": "Dryer",
+    "meaning": "The d95 code tells you the dryer\u2019s exhaust vent is about 95\u202f% blocked. Air can\u2019t escape fast enough, so the dryer overheats, the heating element shuts off, and clothes stay damp. Clearing the blockage",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Quick Power Reset",
+      "Inspect and Clean the Lint Filter",
+      "Check the External Vent Hood"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/dryer/error-d95/"
+  },
+  {
+    "code": "dE",
+    "brand": "LG",
+    "appliance": "Dryer",
+    "meaning": "The dE code means the dryer\u2019s door sensor detects that the door isn\u2019t fully closed or latched. The dryer will refuse to start until the door is sealed, preventing heat from escaping. It usually appear",
+    "difficulty": "Easy",
+    "time_estimate": "15-30 minutes",
+    "common_causes": [
+      "Power reset \u2013 the 60\u2011second check",
+      "Inspect the door gasket and latch area",
+      "Verify latch alignment and movement"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/dryer/error-de/"
+  }
+]

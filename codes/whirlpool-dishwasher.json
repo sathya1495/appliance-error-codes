@@ -1,0 +1,114 @@
+[
+  {
+    "code": "F1",
+    "brand": "Whirlpool",
+    "appliance": "Dishwasher",
+    "meaning": "Error code F1 on your Whirlpool Dishwasher indicates a problem with the wash motor or temperature sensor. This error can cause the dishwasher to stop working or display an error message.    If left un",
+    "difficulty": "Medium",
+    "time_estimate": "30-45 minutes",
+    "common_causes": [
+      "Step 1: Reset the Dishwasher",
+      "Step 2: Check the Wash Motor",
+      "Step 3: Check the Temperature Sensor"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/dishwasher/error-f1/"
+  },
+  {
+    "code": "F2",
+    "brand": "Whirlpool",
+    "appliance": "Dishwasher",
+    "meaning": "Whirlpool Dishwasher error code F2 indicates a water leak detected in the base of the dishwasher. This error code can cause the dishwasher to stop mid-cycle and display the error code.",
+    "difficulty": "Easy",
+    "time_estimate": "15-30 minutes",
+    "common_causes": [
+      "Step 1: Reset the Dishwasher",
+      "Step 2: Check the Water Supply Line",
+      "Step 3: Check the Drain Hose"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/dishwasher/error-f2/"
+  },
+  {
+    "code": "F3",
+    "brand": "Whirlpool",
+    "appliance": "Dishwasher",
+    "meaning": "Error code F3 on your Whirlpool Dishwasher indicates a problem with the wash temperature sensor. This sensor is responsible for monitoring the temperature of the wash water and ensuring it    reaches ",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Dishwasher",
+      "Step 2: Check the Wash Temperature Sensor",
+      "Step 3: Inspect the Sensor Wiring"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/dishwasher/error-f3/"
+  },
+  {
+    "code": "F5",
+    "brand": "Whirlpool",
+    "appliance": "Dishwasher",
+    "meaning": "Error code F5 on your Whirlpool Dishwasher indicates a problem with the rotor position sensor. This sensor monitors the position of the dishwasher's rotor, which is responsible for washing    dishes. ",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Check the error code and reset the dishwasher",
+      "Step 2: Check the rotor position sensor's wiring and connections",
+      "Step 3: Check the rotor position sensor's electrical connections"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/dishwasher/error-f5/"
+  },
+  {
+    "code": "F6",
+    "brand": "Whirlpool",
+    "appliance": "Dishwasher",
+    "meaning": "The Whirlpool Dishwasher error code F6 indicates a problem with the water inlet valve. This error prevents the dishwasher from filling with water, resulting in a 'No Water' or 'No Fill' error    messa",
+    "difficulty": "Medium",
+    "time_estimate": "30-45 minutes",
+    "common_causes": [
+      "Step 1: Reset the Dishwasher",
+      "Step 2: Check the Water Supply",
+      "Step 3: Inspect the Water Inlet Valve"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/dishwasher/error-f6/"
+  },
+  {
+    "code": "F7",
+    "brand": "Whirlpool",
+    "appliance": "Dishwasher",
+    "meaning": "Error code F7 on your Whirlpool Dishwasher indicates a flow meter error, which means the dishwasher is unable to detect water flow. This error can cause the dishwasher to stop mid-cycle or    display ",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Dishwasher",
+      "Step 2: Check the Water Supply",
+      "Step 3: Inspect the Flow Meter Assembly"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/dishwasher/error-f7/"
+  },
+  {
+    "code": "F9",
+    "brand": "Whirlpool",
+    "appliance": "Dishwasher",
+    "meaning": "The Whirlpool Dishwasher error code F9 indicates a problem with the diverter or vent wax motor. This error can cause issues with water flow and drainage, resulting in poor cleaning performance    or e",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Check for a Simple Fix (Power Cycle)",
+      "Step 2: Check the Wax Motor Assembly for Obstructions",
+      "Step 3: Check the Electrical Connections"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/dishwasher/error-f9/"
+  },
+  {
+    "code": "SYMPTOM\u2011NOT\u2011DRAINING",
+    "brand": "Whirlpool",
+    "appliance": "Dishwasher",
+    "meaning": "The SYMPTOM\u2011NOT\u2011DRAINING code tells the control board that water remains in the tub after a cycle finishes. It appears when the drain pump, hose, or float sensor fails to clear water, leaving dishes w",
+    "difficulty": "Medium",
+    "time_estimate": "30\u201145 minutes",
+    "common_causes": [
+      "Power reset \u2013 the 60\u2011second check",
+      "Inspect the drain hose for kinks or blockage",
+      "Check the filter and sump for debris"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/dishwasher/error-symptom\u2011not\u2011draining/"
+  }
+]

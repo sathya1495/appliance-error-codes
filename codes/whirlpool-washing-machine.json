@@ -1,0 +1,128 @@
+[
+  {
+    "code": "F2 E1",
+    "brand": "Whirlpool",
+    "appliance": "Washing Machine",
+    "meaning": "The F2 E1 error code on your Whirlpool Washing Machine indicates that a key or button on the user interface (UI) is stuck. This can prevent you from selecting washing cycles, adjusting options,    or ",
+    "difficulty": "Easy",
+    "time_estimate": "15-30 minutes",
+    "common_causes": [
+      "Step 1: Check for Loose Connections",
+      "Step 2: Reset the Machine",
+      "Step 3: Inspect and Clean the UI"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/washing-machine/error-f2-e1/"
+  },
+  {
+    "code": "F5 E1",
+    "brand": "Whirlpool",
+    "appliance": "Washing Machine",
+    "meaning": "The F5 E1 error code on your Whirlpool Washing Machine indicates a door switch error. This means the washing machine is unable to detect the door being closed, which prevents it from starting    the c",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Washing Machine",
+      "Step 2: Check the Door Switch Assembly",
+      "Step 3: Check the Door Switch Wiring"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/washing-machine/error-f5-e1/"
+  },
+  {
+    "code": "F5 E2",
+    "brand": "Whirlpool",
+    "appliance": "Washing Machine",
+    "meaning": "The Whirlpool Washing Machine error code F5 E2 indicates that the door is not locking properly. This can cause issues with the washer's ability to start or complete a cycle. If you're experiencing    ",
+    "difficulty": "Medium",
+    "time_estimate": "30-45 minutes",
+    "common_causes": [
+      "Step 1: Reset the Washing Machine",
+      "Step 2: Check the Door Latch Assembly",
+      "Step 3: Inspect the Door Strike"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/washing-machine/error-f5-e2/"
+  },
+  {
+    "code": "F7 E1",
+    "brand": "Whirlpool",
+    "appliance": "Washing Machine",
+    "meaning": "The Whirlpool Washing Machine error code F7 E1 indicates a motor speed sensing error. This occurs when the motor's speed sensor fails to detect the motor's rotational speed, causing the washing    mac",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Washing Machine",
+      "Check the Motor Speed Sensor",
+      "Inspect the Motor Control Board"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/washing-machine/error-f7-e1/"
+  },
+  {
+    "code": "F8 E1",
+    "brand": "Whirlpool",
+    "appliance": "Washing Machine",
+    "meaning": "Whirlpool Washing Machine error code F8 E1 indicates a low water flow issue, where the machine is unable to fill with water properly. This can cause the machine to stop mid-cycle or fail    to complet",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Machine",
+      "Step 2: Check the Water Supply",
+      "Step 3: Inspect the Water Inlet Valve"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/washing-machine/error-f8-e1/"
+  },
+  {
+    "code": "F8 E2",
+    "brand": "Whirlpool",
+    "appliance": "Washing Machine",
+    "meaning": "The Whirlpool Washing Machine error code F8 E2 indicates a dispenser system problem. This error can cause issues with detergent dispensing, leading to poor cleaning performance and potentially    dama",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Check for Loose Connections",
+      "Step 2: Reset the Dispenser System",
+      "Step 3: Inspect the Dispenser System Module"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/washing-machine/error-f8-e2/"
+  },
+  {
+    "code": "F9 E1",
+    "brand": "Whirlpool",
+    "appliance": "Washing Machine",
+    "meaning": "Error code F9 E1 on your Whirlpool Washing Machine indicates a long drain time, which can be caused by clogged drain pumps, faulty drain sensors, or issues with the washing machine's control    board.",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Washing Machine",
+      "Step 2: Check the Drain Pump Filter",
+      "Step 3: Inspect the Drain Pump and Tub"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/washing-machine/error-f9-e1/"
+  },
+  {
+    "code": "LOC",
+    "brand": "Whirlpool",
+    "appliance": "Washing Machine",
+    "meaning": "Whirlpool Washing Machine error code LOC indicates that the control lock is activated, preventing the washer from operating. This error usually occurs when the lock button is pressed and    held for a",
+    "difficulty": "Easy",
+    "time_estimate": "15-30 minutes",
+    "common_causes": [
+      "Step 1: Check the Control Lock Button",
+      "Step 2: Reset the Control Panel",
+      "Step 3: Check the Control Lock Circuit"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/washing-machine/error-loc/"
+  },
+  {
+    "code": "Sud",
+    "brand": "Whirlpool",
+    "appliance": "Washing Machine",
+    "meaning": "Error code Sud on your Whirlpool Washing Machine indicates that the machine has detected excess suds during the wash cycle. This can cause the machine to malfunction and may result in poor cleaning pe",
+    "difficulty": "Easy",
+    "time_estimate": "15-30 minutes",
+    "common_causes": [
+      "Step 1: Check the pressure switch",
+      "Step 2: Check the Drain Pump Filter",
+      "Step 3: Check the Wash Cycle Settings"
+    ],
+    "guide_url": "https://fixcodepro.com/whirlpool/washing-machine/error-sud/"
+  }
+]

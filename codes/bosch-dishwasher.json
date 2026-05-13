@@ -1,0 +1,156 @@
+[
+  {
+    "code": "E01",
+    "brand": "Bosch",
+    "appliance": "Dishwasher",
+    "meaning": "Bosch Dishwasher error code E01 indicates a problem with the heater relay on the main control board. This error occurs when the control board fails to send the correct signal to the heater,    resulti",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Main Control Board",
+      "Step 2: Check the Heater Relay for Proper Function",
+      "Step 3: Check the Power Supply to the Heater Relay"
+    ],
+    "guide_url": "https://fixcodepro.com/bosch/dishwasher/error-e01/"
+  },
+  {
+    "code": "E09",
+    "brand": "Bosch",
+    "appliance": "Dishwasher",
+    "meaning": "Bosch Dishwasher error code E09 indicates a heating element failure. This error occurs when the heating element, usually located at the bottom of the dishwasher, is not functioning correctly.    The s",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Dishwasher",
+      "Step 2: Check the Heating Element for Visual Damage",
+      "Step 3: Measure the Resistance of the Heating Element"
+    ],
+    "guide_url": "https://fixcodepro.com/bosch/dishwasher/error-e09/"
+  },
+  {
+    "code": "E12",
+    "brand": "Bosch",
+    "appliance": "Dishwasher",
+    "meaning": "Bosch Dishwasher error code E12 indicates a problem with the heating element due to scale or lime buildup. This error can cause your dishwasher to stop working properly, leaving your dishes    dirty a",
+    "difficulty": "Easy",
+    "time_estimate": "30-45 minutes",
+    "common_causes": [
+      "Reset the Dishwasher",
+      "Check the Heating Element",
+      "Clean the Heating Element"
+    ],
+    "guide_url": "https://fixcodepro.com/bosch/dishwasher/error-e12/"
+  },
+  {
+    "code": "E14",
+    "brand": "Bosch",
+    "appliance": "Dishwasher",
+    "meaning": "Error code E14 on your Bosch Dishwasher indicates a flow sensor error. This means the dishwasher is not detecting water flow, which prevents it from completing the wash cycle. You may see    a flashin",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Dishwasher",
+      "Step 2: Check the Water Supply",
+      "Step 3: Inspect the Flow Sensor"
+    ],
+    "guide_url": "https://fixcodepro.com/bosch/dishwasher/error-e14/"
+  },
+  {
+    "code": "E15-parts",
+    "brand": "Bosch",
+    "appliance": "Dishwasher",
+    "meaning": "Guide to the best replacement parts for fixing Bosch Dishwasher error code E15 (water in base pan). Includes float switches, inlet valves, drain hoses with compatibility info.",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Diagnose Which Part Failed",
+      "Step 2: Test the Float Switch",
+      "Step 3: Replace the Faulty Part"
+    ],
+    "guide_url": "https://fixcodepro.com/bosch/dishwasher/error-e15-parts/"
+  },
+  {
+    "code": "E15",
+    "brand": "Bosch",
+    "appliance": "Dishwasher",
+    "meaning": "The Bosch Dishwasher error code E15 indicates that water has been detected in the base pan. This means there's a leak somewhere in the dishwasher, which can cause damage to the surrounding    area and",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Check and Reset the Float Switch",
+      "Step 2: Inspect and Replace the Water Inlet Valve",
+      "Step 3: Check and Clean the Drain Hose"
+    ],
+    "guide_url": "https://fixcodepro.com/bosch/dishwasher/error-e15/"
+  },
+  {
+    "code": "E17",
+    "brand": "Bosch",
+    "appliance": "Dishwasher",
+    "meaning": "Bosch Dishwasher error code E17 indicates that the dishwasher has detected excessive water. This error means that the water level in the tub is too high, which can cause the dishwasher to    malfuncti",
+    "difficulty": "Medium",
+    "time_estimate": "30-45 minutes",
+    "common_causes": [
+      "Reset the Dishwasher",
+      "Check the Water Level Sensor",
+      "Inspect the Float Switch Assembly"
+    ],
+    "guide_url": "https://fixcodepro.com/bosch/dishwasher/error-e17/"
+  },
+  {
+    "code": "E22",
+    "brand": "Bosch",
+    "appliance": "Dishwasher",
+    "meaning": "Error code E22 on your Bosch Dishwasher indicates that the filter or drain is clogged, preventing water from draining properly. This can cause poor cleaning performance, unusual noises during    the c",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Power Cycle the Dishwasher",
+      "Step 2: Check and Clean the Filter",
+      "Step 3: Inspect and Clean the Drain"
+    ],
+    "guide_url": "https://fixcodepro.com/bosch/dishwasher/error-e22/"
+  },
+  {
+    "code": "E24",
+    "brand": "Bosch",
+    "appliance": "Dishwasher",
+    "meaning": "Error code E24 on your Bosch Dishwasher indicates that the drain hose is kinked or clogged. This prevents the dishwasher from draining properly, causing water to accumulate inside the dishwasher.    I",
+    "difficulty": "Easy",
+    "time_estimate": "15-30 minutes",
+    "common_causes": [
+      "Step 1: Check the drain hose for kinks or blockages",
+      "Step 2: Check the drain filter for blockages",
+      "Step 3: Check the dishwasher's drain pump for blockages"
+    ],
+    "guide_url": "https://fixcodepro.com/bosch/dishwasher/error-e24/"
+  },
+  {
+    "code": "E25",
+    "brand": "Bosch",
+    "appliance": "Dishwasher",
+    "meaning": "Bosch Dishwasher error code E25 indicates that the drain pump impeller is blocked, causing water to accumulate in the dishwasher. This can lead to poor washing performance, increased energy    consump",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset and Power Cycle",
+      "Check the Drain Pump Impeller",
+      "Clear Blockages"
+    ],
+    "guide_url": "https://fixcodepro.com/bosch/dishwasher/error-e25/"
+  },
+  {
+    "code": "SYMPTOM\u2011NOT\u2011DRAINING",
+    "brand": "Bosch",
+    "appliance": "Dishwasher",
+    "meaning": "The SYMPTOM\u2011NOT\u2011DRAINING code appears when the control board detects water left in the tub after the drain cycle. It means the dishwasher cannot pump out water fast enough, which can leave dishes sogg",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Power reset \u2013 the 60\u2011second check",
+      "Inspect the drain hose for kinks or blockage",
+      "Check the drain pump and impeller"
+    ],
+    "guide_url": "https://fixcodepro.com/bosch/dishwasher/error-symptom\u2011not\u2011draining/"
+  }
+]

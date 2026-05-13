@@ -1,0 +1,142 @@
+[
+  {
+    "code": "AE",
+    "brand": "LG",
+    "appliance": "Dishwasher",
+    "meaning": "Error code AE on your LG Dishwasher indicates that a leak has been detected in the base pan. This can cause water to leak onto the floor, and the dishwasher will not function properly until    the iss",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Dishwasher",
+      "Step 2: Check the Base Pan Gasket",
+      "Step 3: Check the Float Switch"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/dishwasher/error-ae/"
+  },
+  {
+    "code": "E1",
+    "brand": "LG",
+    "appliance": "Dishwasher",
+    "meaning": "Error code E1 on your LG Dishwasher indicates a leak detected or water in the base. This error means that the dishwasher has detected water in the base or is experiencing a leak, which can    cause da",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Dishwasher",
+      "Check the Float Switch",
+      "Inspect the Water Level Sensor"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/dishwasher/error-e1/"
+  },
+  {
+    "code": "FE",
+    "brand": "LG",
+    "appliance": "Dishwasher",
+    "meaning": "The LG Dishwasher error code FE indicates that the float switch is overfilled, preventing the dishwasher from properly draining water. This error often causes the dishwasher to stop mid-cycle    or di",
+    "difficulty": "Medium",
+    "time_estimate": "30-45 minutes",
+    "common_causes": [
+      "Reset the Dishwasher",
+      "Check the Float Switch",
+      "Check the Water Level Sensor"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/dishwasher/error-fe/"
+  },
+  {
+    "code": "HE",
+    "brand": "LG",
+    "appliance": "Dishwasher",
+    "meaning": "The LG Dishwasher error code HE indicates a heater circuit error. This means that the dishwasher's heating element is not functioning properly, causing the water temperature to be too low.    If left ",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Dishwasher (Power Cycle)",
+      "Check the Heating Element",
+      "Inspect the Thermostat"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/dishwasher/error-he/"
+  },
+  {
+    "code": "IE",
+    "brand": "LG",
+    "appliance": "Dishwasher",
+    "meaning": "Error code IE on your LG Dishwasher indicates a water inlet error, which means the dishwasher is not filling with water. You might see this error code displayed on the control panel, and    the dishwa",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Dishwasher",
+      "Step 2: Check the Water Supply Lines",
+      "Step 3: Check the Water Level Sensor"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/dishwasher/error-ie/"
+  },
+  {
+    "code": "LE",
+    "brand": "LG",
+    "appliance": "Dishwasher",
+    "meaning": "The LG Dishwasher error code LE indicates a motor error. This error means that the wash motor has malfunctioned, preventing the dishwasher from functioning properly. The user may experience    symptom",
+    "difficulty": "Medium",
+    "time_estimate": "30-45 minutes",
+    "common_causes": [
+      "Step 1: Reset the Dishwasher",
+      "Step 2: Check the Wash Motor Connections",
+      "Step 3: Inspect the Wash Motor for Damage"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/dishwasher/error-le/"
+  },
+  {
+    "code": "nE",
+    "brand": "LG",
+    "appliance": "Dishwasher",
+    "meaning": "The LG Dishwasher error code nE indicates a wash motor error, which prevents the dishwasher from properly washing dishes. This error is usually caused by a faulty or malfunctioning wash motor,    whic",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Dishwasher",
+      "Step 2: Check the Vario Motor for Signs of Failure",
+      "Step 3: Inspect the Vario Motor for Physical Damage"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/dishwasher/error-ne/"
+  },
+  {
+    "code": "OE",
+    "brand": "LG",
+    "appliance": "Dishwasher",
+    "meaning": "LG Dishwasher error code OE indicates a drain error. The dishwasher is unable to drain water properly, causing it to overflow and leak. This can be due to clogged filters, faulty drain pumps,    or is",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Dishwasher (Power Cycle)",
+      "Check the Drain Hose and Filters",
+      "Check the Drain Pump"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/dishwasher/error-oe/"
+  },
+  {
+    "code": "SYMPTOM\u2011NOT\u2011DRAINING",
+    "brand": "LG",
+    "appliance": "Dishwasher",
+    "meaning": "The SYMPTOM\u2011NOT\u2011DRAINING code tells you that the dishwasher\u2019s drain cycle has failed. Water stays at the bottom of the tub after a wash, leaving dishes wet and risking leaks onto the floor or damage t",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Power reset \u2013 the 60\u2011second check",
+      "Inspect the drain hose for kinks or blockages",
+      "Clean the interior filter and trap"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/dishwasher/error-symptom\u2011not\u2011draining/"
+  },
+  {
+    "code": "tE",
+    "brand": "LG",
+    "appliance": "Dishwasher",
+    "meaning": "The LG Dishwasher error code tE indicates a thermistor error. This error occurs when the temperature sensor in your LG dishwasher fails to provide accurate readings. As a result, your dishwasher    ma",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Step 1: Reset the Dishwasher",
+      "Step 2: Check the Thermistor",
+      "Step 3: Check the Wiring"
+    ],
+    "guide_url": "https://fixcodepro.com/lg/dishwasher/error-te/"
+  }
+]

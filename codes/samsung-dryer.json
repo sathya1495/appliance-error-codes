@@ -1,0 +1,184 @@
+[
+  {
+    "code": "2E",
+    "brand": "Samsung",
+    "appliance": "Dryer",
+    "meaning": "The 2E code tells the dryer that the main control board cannot communicate properly with the motor or sensor circuits. It usually means a loose connector, a broken wire, or a faulty control board.",
+    "difficulty": "Medium",
+    "time_estimate": "30\u201145 minutes",
+    "common_causes": [
+      "Power reset \u2013 the 60\u2011second check",
+      "Inspect the door latch and its wiring",
+      "Verify the main control board connector harness"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dryer/error-2e/"
+  },
+  {
+    "code": "9E",
+    "brand": "Samsung",
+    "appliance": "Dryer",
+    "meaning": "Error\u202f9E tells you the dryer is seeing a voltage that\u2019s lower than the spec or fluctuating wildly. The control board interprets this as an unsafe power condition and stops the cycle to protect the hea",
+    "difficulty": "Medium",
+    "time_estimate": "30-45 minutes",
+    "common_causes": [
+      "Power\u2011cycle the dryer (quick reset)",
+      "Inspect the power cord and outlet",
+      "Check voltage at the dryer\u2019s terminal block"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dryer/error-9e/"
+  },
+  {
+    "code": "AE",
+    "brand": "Samsung",
+    "appliance": "Dryer",
+    "meaning": "The AE code means the dryer\u2019s main control board cannot communicate with the secondary sensor board that monitors the drum motor and temperature sensors. When the link fails, the dryer stops heating, ",
+    "difficulty": "Medium",
+    "time_estimate": "30\u201160 minutes",
+    "common_causes": [
+      "Power Reset \u2013 The Quickest Test",
+      "Remove Rear Access Panel",
+      "Inspect Connectors for Loose Pins or Corrosion"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dryer/error-ae/"
+  },
+  {
+    "code": "bE",
+    "brand": "Samsung",
+    "appliance": "Dryer",
+    "meaning": "The bE code appears when the dryer\u2019s control board thinks a button is being held down continuously. The affected button stays lit, the timer won\u2019t change, and the dryer may refuse to start until the c",
+    "difficulty": "Medium",
+    "time_estimate": "15\u201130 minutes",
+    "common_causes": [
+      "Power\u2011Cycle the Dryer",
+      "Remove the Front Access Panel",
+      "Inspect the Suspect Button"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dryer/error-be/"
+  },
+  {
+    "code": "dC",
+    "brand": "Samsung",
+    "appliance": "Dryer",
+    "meaning": "The dC code tells the dryer that the door was detected as open while a cycle was running. The controller stops heating and may pause the timer, so clothes stay damp.",
+    "difficulty": "Medium",
+    "time_estimate": "15-30 minutes",
+    "common_causes": [
+      "Power\u2011Cycle the Dryer",
+      "Inspect the Door Gasket and Latch",
+      "Test the Door Switch with a Multimeter"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dryer/error-dc/"
+  },
+  {
+    "code": "dE",
+    "brand": "Samsung",
+    "appliance": "Dryer",
+    "meaning": "The Samsung Dryer error code dE indicates a door switch error, meaning the dryer's control board is not receiving the proper signal from the door switch, preventing the dryer from operating.    This e",
+    "difficulty": "Easy",
+    "time_estimate": "15-30 minutes",
+    "common_causes": [
+      "Reset the Dryer",
+      "Inspect the Door Switch",
+      "Check the Wire Harness"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dryer/error-de/"
+  },
+  {
+    "code": "EE",
+    "brand": "Samsung",
+    "appliance": "Dryer",
+    "meaning": "The EE code tells you that the dryer\u2019s heating circuit has gotten too hot. Samsung\u2019s control board stops the heater and shows EE to protect the appliance from fire. You\u2019ll notice the dryer won\u2019t heat,",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Power\u2011Cycle the Dryer (Quick Reset)",
+      "Clear Lint and Verify Exhaust Vent",
+      "Test the Thermal Fuse for Continuity"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dryer/error-ee/"
+  },
+  {
+    "code": "FE",
+    "brand": "Samsung",
+    "appliance": "Dryer",
+    "meaning": "The FE code tells the dryer that the incoming power frequency (50\u202fHz or 60\u202fHz) is outside the range the machine expects. When the dryer detects this mismatch it shuts off heating and may stop the drum",
+    "difficulty": "Medium",
+    "time_estimate": "30-45 minutes",
+    "common_causes": [
+      "Power Cycle the Dryer (Quick Reset)",
+      "Inspect Power Cord and Wall Outlet",
+      "Verify the Frequency Sensor (if equipped)"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dryer/error-fe/"
+  },
+  {
+    "code": "HE",
+    "brand": "Samsung",
+    "appliance": "Dryer",
+    "meaning": "The Samsung Dryer error code HE indicates a heater error or heating element failure. This can be caused by a faulty heating element, a malfunctioning thermostat, or a problem with the dryer's    elect",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Reset the Dryer",
+      "Check the Power Supply",
+      "Inspect the Heating Element"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dryer/error-he/"
+  },
+  {
+    "code": "SYMPTOM\u2011NOT\u2011HEATING",
+    "brand": "Samsung",
+    "appliance": "Dryer",
+    "meaning": "The SYMPTOM\u2011NOT\u2011HEATING code tells the dryer\u2019s control board that it cannot generate heat. The drum will tumble, but clothes stay damp and the display may flash a warning. The fault usually involves t",
+    "difficulty": "Medium",
+    "time_estimate": "15\u201130 minutes",
+    "common_causes": [
+      "Quick Power Reset",
+      "Clean Lint Filter and Vent Path",
+      "Safety First \u2013 Disconnect Power"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dryer/error-symptom\u2011not\u2011heating/"
+  },
+  {
+    "code": "SYMPTOM-TAKES-TOO-LONG",
+    "brand": "Samsung",
+    "appliance": "Dryer",
+    "meaning": "The SYMPTOM-TAKES-TOO-LONG code appears when the dryer\u2019s cycle finishes but the clothes are still damp. It means the dryer isn\u2019t removing enough moisture, usually because heating, airflow, or moisture",
+    "difficulty": "Medium",
+    "time_estimate": "30-45 minutes",
+    "common_causes": [
+      "Power\u2011Cycle the Dryer (Quick Reset)",
+      "Inspect and Clean the Lint Filter and Exhaust Duct",
+      "Check the Moisture Sensor Bars"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dryer/error-symptom-takes-too-long/"
+  },
+  {
+    "code": "SYMPTOM\u2011WONT\u2011START",
+    "brand": "Samsung",
+    "appliance": "Dryer",
+    "meaning": "The SYMPTOM\u2011WONT\u2011START code appears when the dryer refuses to spin or heat after you press Start. It usually means the control board isn\u2019t receiving a valid start signal because a door switch, start s",
+    "difficulty": "Medium",
+    "time_estimate": "15\u201130 minutes",
+    "common_causes": [
+      "Quick Power Reset",
+      "Confirm Door Is Fully Closed",
+      "Test the Door Latch Switch"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dryer/error-symptom\u2011wont\u2011start/"
+  },
+  {
+    "code": "tS",
+    "brand": "Samsung",
+    "appliance": "Dryer",
+    "meaning": "The tS code means the dryer\u2019s temperature sensor (thermistor) is reporting a value that\u2019s out of the normal range. When the sensor can\u2019t be trusted, the dryer disables heating to protect the drum and ",
+    "difficulty": "Medium",
+    "time_estimate": "30-60 minutes",
+    "common_causes": [
+      "Quick Power Reset",
+      "Access the Thermistor Housing",
+      "Inspect Wiring and Connectors"
+    ],
+    "guide_url": "https://fixcodepro.com/samsung/dryer/error-ts/"
+  }
+]
